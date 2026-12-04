@@ -13,7 +13,7 @@
 #   clean        remove .next build artefacts
 # ──────────────────────────────────────────────────────────────────────────────
 
-.DEFAULT_GOAL := all
+.DEFAULT_GOAL := help
 
 WEBUI    := webui
 PORT     ?= 3010
