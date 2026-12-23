@@ -17,7 +17,7 @@ const PLATFORM_NAME = process.env.NEXT_PUBLIC_PLATFORM_NAME ?? "Acadia";
 
 export const metadata: Metadata = {
   title: `${PLATFORM_NAME} IV&V Console`,
-  description: "Operator console for SiliconCentric IV&V validation runs",
+  description: "Operator console for SOCCENTRIC IV&V validation runs",
 };
 
 export default function RootLayout({

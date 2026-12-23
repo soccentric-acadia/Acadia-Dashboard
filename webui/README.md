@@ -1,6 +1,6 @@
 # Acadia IV&V Web Console
 
-Next.js operator console for the SiliconCentric IV&V platform. The UI talks to the Acadia Server REST API and documented run/log SSE streams only.
+Next.js operator console for the SOCCENTRIC IV&V platform. The UI talks to the Acadia Server REST API and documented run/log SSE streams only.
 
 ## Features
 
